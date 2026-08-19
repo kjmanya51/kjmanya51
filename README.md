@@ -22,7 +22,7 @@
 ## 👋 Who I Am
 
 ```typescript
-const manya = {
+const KJ Manya = {
   title: "Full Stack Developer | CS Student",
   stack: ["Python", "JavaScript", "React", "Node.js", "MongoDB"],
   launchedProjects: [
